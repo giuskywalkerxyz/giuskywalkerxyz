@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://giullianoamaral.com">
-  <img src="assets/banner-hacker.png" alt="root@giuskywalker — Giulliano Amaral · Vulnerability Researcher · Offensive Security" width="860">
+  <img src="assets/banner-terminal.png" alt="root@giuskywalker — Giulliano Amaral · Vulnerability Researcher · Offensive Security" width="860">
 </a>
 
 **Vulnerability researcher** · Rio de Janeiro, Brazil
