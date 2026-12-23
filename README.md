@@ -36,7 +36,6 @@ Advisories and CVEs are listed on [giullianoamaral.com](https://giullianoamaral.
 
 - **Writeups and research:** [giullianoamaral.com](https://giullianoamaral.com)
 - **YouTube:** machines and techniques, solved end to end — [@giullianoamaralsec](https://www.youtube.com/@giullianoamaralsec)
-- **Retired HackTheBox writeups:** [htb-writeups-retired](https://github.com/giuskywalkerxyz/htb-writeups-retired)
 
 ### `root@giuskywalker:~#` ctf
 
