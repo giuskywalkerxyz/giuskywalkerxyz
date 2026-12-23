@@ -46,7 +46,6 @@ Advisories and CVEs are listed on [giullianoamaral.com](https://giullianoamaral.
 
 ```console
 root@giuskywalker:~# echo "Only test what you are authorized to test."
-Only test what you are authorized to test.
 ```
 
 </div>
