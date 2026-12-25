@@ -1,19 +1,19 @@
 <div align="center">
 
 <a href="https://giullianoamaral.com">
-  <img src="assets/banner-terminal.png" alt="root@giuskywalker — Giulliano Amaral · Vulnerability Researcher · Offensive Security" width="860">
+  <img src="assets/banner.svg" alt="root@giuskywalker — Giulliano Amaral · Vulnerability Researcher · Offensive Security" width="860">
 </a>
 
 **Vulnerability researcher** · Rio de Janeiro, Brazil
 
-[![Website](https://img.shields.io/badge/giullianoamaral.com-0d1117?style=flat-square&logo=googlechrome&logoColor=39ff14)](https://giullianoamaral.com)
-[![YouTube](https://img.shields.io/badge/@giullianoamaralsec-0d1117?style=flat-square&logo=youtube&logoColor=ff3b5c)](https://www.youtube.com/@giullianoamaralsec)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=2de2e6)](https://www.linkedin.com/in/giulliano-amaral/)
-[![Email](https://img.shields.io/badge/giuskywalker@pm.me-0d1117?style=flat-square&logo=protonmail&logoColor=39ff14)](mailto:giuskywalker@pm.me)
+[![Website](https://img.shields.io/badge/giullianoamaral.com-05090b?style=flat-square&logo=googlechrome&logoColor=3ddc84)](https://giullianoamaral.com)
+[![YouTube](https://img.shields.io/badge/@giullianoamaralsec-05090b?style=flat-square&logo=youtube&logoColor=ff3350)](https://www.youtube.com/@giullianoamaralsec)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-05090b?style=flat-square&logo=linkedin&logoColor=2de2c6)](https://www.linkedin.com/in/giulliano-amaral/)
+[![Email](https://img.shields.io/badge/giuskywalker@pm.me-05090b?style=flat-square&logo=protonmail&logoColor=3ddc84)](mailto:giuskywalker@pm.me)
 
 </div>
 
----
+<img src="assets/saber.svg" alt="" width="100%">
 
 ```console
 root@giuskywalker:~# whoami
@@ -41,6 +41,8 @@ Advisories and CVEs are listed on [giullianoamaral.com](https://giullianoamaral.
 
 <a href="https://app.hackthebox.com/users/768648"><img src="https://www.hackthebox.com/badge/image/768648" alt="HackTheBox profile"></a>
 <a href="https://tryhackme.com/p/giuskywalker"><img src="https://tryhackme-badges.s3.amazonaws.com/giuskywalker.png" alt="TryHackMe profile"></a>
+
+<img src="assets/saber.svg" alt="" width="100%">
 
 <div align="center">
 
